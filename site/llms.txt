@@ -1,0 +1,22 @@
+# Vikar's Academy
+
+> Live online tuition for Class 6–12 students in India, for CBSE, ICSE/ISC, IB (MYP and DP) and State Board. Classes are 1:1 personalised or small groups of up to 3 students of the same class and board. Every teacher has 4+ years of teaching experience. The first demo class is free.
+
+Key facts:
+- Founder: Karthika, educator, who personally taught 250+ students. Over 3,000 students taught by the academy's teachers.
+- Classes: 6, 7, 8, 9, 10, 11, 12 only. Not JEE or NEET coaching.
+- Boards: CBSE, ICSE/ISC, IB, State Board.
+- Formats: 1:1 personalised tuition; 1:3 small group (max 3 students).
+- Includes a personalised study plan and monthly progress reports.
+- Free demo: a live trial class; parents receive a short note on the child's strengths and gaps. No payment details, no sales calls.
+- Contact: WhatsApp +91 91411 20380, email vikarsacademy@gmail.com.
+
+## Pages
+- [Home and free demo booking](https://vikarsacademy.in/): overview, class formats, how it works, founder, reviews, FAQ and the demo form.
+- [CBSE online tuition](https://vikarsacademy.in/cbse): NCERT-first teaching for Classes 6–12.
+- [ICSE / ISC online tuition](https://vikarsacademy.in/icse): CISCE syllabus support.
+- [IB online tuition](https://vikarsacademy.in/ib): MYP and DP support.
+- [State Board online tuition](https://vikarsacademy.in/state-board): state syllabus support.
+
+## Booking
+- [Book a free demo class](https://vikarsacademy.in/#demo): two-step form (class and board, then parent's name, WhatsApp number and preferred time). Exposed to agents as WebMCP tool `book_free_demo`.

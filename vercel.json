@@ -1,5 +1,24 @@
 {
-    "buildCommand": "npm run build",
-    "outputDirectory": "dist",
-    "framework": "vite"
+  "framework": null,
+  "installCommand": "echo 'static site: no install'",
+  "buildCommand": "echo 'static site: no build'",
+  "outputDirectory": "site",
+  "cleanUrls": false,
+  "rewrites": [
+    { "source": "/cbse", "destination": "/cbse.html" },
+    { "source": "/icse", "destination": "/icse.html" },
+    { "source": "/ib", "destination": "/ib.html" },
+    { "source": "/state-board", "destination": "/state-board.html" },
+    { "source": "/privacy", "destination": "/privacy.html" },
+    { "source": "/terms", "destination": "/terms.html" }
+  ],
+  "redirects": [
+    { "source": "/cbse.html", "destination": "/cbse", "permanent": true },
+    { "source": "/icse.html", "destination": "/icse", "permanent": true },
+    { "source": "/ib.html", "destination": "/ib", "permanent": true },
+    { "source": "/state-board.html", "destination": "/state-board", "permanent": true },
+    { "source": "/privacy.html", "destination": "/privacy", "permanent": true },
+    { "source": "/terms.html", "destination": "/terms", "permanent": true },
+    { "source": "/contact", "destination": "/#demo", "permanent": false }
+  ]
 }

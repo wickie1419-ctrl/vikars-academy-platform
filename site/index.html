@@ -955,7 +955,7 @@ footer .fgrid{grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:28px;align-items:sta
      <label class="dchip"><input type="radio" name="slot" value="Weekend morning" toolparamdescription="Preferred time for the demo class"><span>Weekend morning</span></label>
      <label class="dchip"><input type="radio" name="slot" value="Weekend evening" toolparamdescription="Preferred time for the demo class"><span>Weekend evening</span></label>
     </div></fieldset>
-    <div class="dhp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+    <div class="dhp" aria-hidden="true"><label>Leave this empty<input name="hp_url" tabindex="-1" autocomplete="off"></label></div>
     <input type="hidden" name="source" id="dsrc">
     <p class="dsafe"><span>✓ 100% free</span><span>✓ No payment details</span><span>✓ No sales calls</span></p>
     <button class="btn gold" type="submit" id="dsubmit">Book my free demo class</button>
@@ -1147,10 +1147,10 @@ document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(
   e.preventDefault();
   const ok1=check1(),ok2=check2();
   if(!ok1){step(1);}
-  const bot=f.elements.website.value||Date.now()-t0<2500&&!e.agentInvoked;
+  const bot=f.elements.hp_url.value||Date.now()-t0<2500&&!e.agentInvoked;
   if(!(ok1&&ok2)){const m='Please fix: '+[...f.querySelectorAll('.derr:not([hidden])')].map(x=>x.textContent).join(' ');$('dlive').textContent=m;if(e.agentInvoked&&e.respondWith)e.respondWith(Promise.resolve(m));return}
   build();
-  if(!bot){try{fetch('https://script.google.com/macros/s/AKfycbwlofgIn9sfxk7kKe4-ine9lMd9bHTLN0c_4w5_VwVbHz-7pTKLWcHS3-c6bF0BXMklUw/exec',{method:'POST',mode:'no-cors',keepalive:true,body:new URLSearchParams({parent_name:$('dname').value.trim(),whatsapp:'+91 '+digits(),class:val('class'),board:val('board'),format:val('format'),slot:val('slot'),updates:$('dupd').checked?'yes':'no',source:$('dsrc').value,page:location.pathname,website:f.elements.website.value})}).catch(()=>{})}catch(_){}}
+  if(!bot){const LU='https://script.google.com/macros/s/AKfycbwlofgIn9sfxk7kKe4-ine9lMd9bHTLN0c_4w5_VwVbHz-7pTKLWcHS3-c6bF0BXMklUw/exec',lb=new URLSearchParams({parent_name:$('dname').value.trim(),whatsapp:'+91 '+digits(),class:val('class'),board:val('board'),format:val('format'),slot:val('slot'),updates:$('dupd').checked?'yes':'no',source:$('dsrc').value,page:location.pathname,website:f.elements.hp_url.value});let sent=false;try{sent=navigator.sendBeacon(LU,lb)}catch(_){}if(!sent)fetch(LU,{method:'POST',mode:'no-cors',body:lb}).catch(()=>{})}
   $('dokname').textContent=$('dname').value.trim().split(' ')[0];
   f.classList.add('done');$('dok').hidden=false;$('dok').focus({preventScroll:true});
   const m=`Demo request ready for ${val('class')} ${val('board')}. Parent must tap "Send on WhatsApp" to confirm.`;

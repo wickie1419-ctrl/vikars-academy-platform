@@ -1150,12 +1150,12 @@ document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(
   const bot=f.elements.website.value||Date.now()-t0<2500&&!e.agentInvoked;
   if(!(ok1&&ok2)){const m='Please fix: '+[...f.querySelectorAll('.derr:not([hidden])')].map(x=>x.textContent).join(' ');$('dlive').textContent=m;if(e.agentInvoked&&e.respondWith)e.respondWith(Promise.resolve(m));return}
   build();
+  if(!bot){try{fetch('https://script.google.com/macros/s/AKfycbxfSDim-MWdMeXcoQ25zLxhRfO-AOCh3kYOX5rC6_J4j0CbS-fGkrjvPJohh9hDdfSlDQ/exec',{method:'POST',mode:'no-cors',keepalive:true,body:new URLSearchParams({parent_name:$('dname').value.trim(),whatsapp:'+91 '+digits(),class:val('class'),board:val('board'),format:val('format'),slot:val('slot'),updates:$('dupd').checked?'yes':'no',source:$('dsrc').value,page:location.pathname,website:f.elements.website.value})}).catch(()=>{})}catch(_){}}
   $('dokname').textContent=$('dname').value.trim().split(' ')[0];
   f.classList.add('done');$('dok').hidden=false;$('dok').focus({preventScroll:true});
   const m=`Demo request ready for ${val('class')} ${val('board')}. Parent must tap "Send on WhatsApp" to confirm.`;
   $('dlive').textContent='Almost done. Tap Send on WhatsApp to confirm your demo.';
   if(e.agentInvoked&&e.respondWith)e.respondWith(Promise.resolve(m));
-  if(bot)return; // honeypot or too fast: show success, send nothing (wire to backend later)
  });
  $('dedit').addEventListener('click',()=>{f.classList.remove('done');$('dok').hidden=true;step(2)});
  window.setDemoFormat=v=>{const r=f.querySelector(`input[name="format"][value="${v}"]`);if(r)r.checked=true};

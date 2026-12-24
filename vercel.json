@@ -10,7 +10,15 @@
     { "source": "/ib", "destination": "/ib.html" },
     { "source": "/state-board", "destination": "/state-board.html" },
     { "source": "/privacy", "destination": "/privacy.html" },
-    { "source": "/terms", "destination": "/terms.html" }
+    { "source": "/terms", "destination": "/terms.html" },
+    { "source": "/class-10-online-tuition", "destination": "/class-10-online-tuition.html" },
+    { "source": "/class-9-online-tuition", "destination": "/class-9-online-tuition.html" },
+    { "source": "/class-6-8-online-tuition", "destination": "/class-6-8-online-tuition.html" },
+    { "source": "/class-11-12-online-tuition", "destination": "/class-11-12-online-tuition.html" },
+    { "source": "/online-maths-tuition", "destination": "/online-maths-tuition.html" },
+    { "source": "/one-to-one-online-tuition", "destination": "/one-to-one-online-tuition.html" },
+    { "source": "/online-tuition-fees", "destination": "/online-tuition-fees.html" },
+    { "source": "/guides/cbse-class-10-two-board-exams-2027", "destination": "/guides/cbse-class-10-two-board-exams-2027.html" }
   ],
   "redirects": [
     { "source": "/cbse.html", "destination": "/cbse", "permanent": true },
@@ -19,6 +27,14 @@
     { "source": "/state-board.html", "destination": "/state-board", "permanent": true },
     { "source": "/privacy.html", "destination": "/privacy", "permanent": true },
     { "source": "/terms.html", "destination": "/terms", "permanent": true },
+    { "source": "/class-10-online-tuition.html", "destination": "/class-10-online-tuition", "permanent": true },
+    { "source": "/class-9-online-tuition.html", "destination": "/class-9-online-tuition", "permanent": true },
+    { "source": "/class-6-8-online-tuition.html", "destination": "/class-6-8-online-tuition", "permanent": true },
+    { "source": "/class-11-12-online-tuition.html", "destination": "/class-11-12-online-tuition", "permanent": true },
+    { "source": "/online-maths-tuition.html", "destination": "/online-maths-tuition", "permanent": true },
+    { "source": "/one-to-one-online-tuition.html", "destination": "/one-to-one-online-tuition", "permanent": true },
+    { "source": "/online-tuition-fees.html", "destination": "/online-tuition-fees", "permanent": true },
+    { "source": "/guides/cbse-class-10-two-board-exams-2027.html", "destination": "/guides/cbse-class-10-two-board-exams-2027", "permanent": true },
     { "source": "/contact", "destination": "/#demo", "permanent": false }
   ]
 }

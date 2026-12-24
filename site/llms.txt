@@ -17,6 +17,14 @@ Key facts:
 - [ICSE / ISC online tuition](https://vikarsacademy.in/icse): CISCE syllabus support.
 - [IB online tuition](https://vikarsacademy.in/ib): MYP and DP support.
 - [State Board online tuition](https://vikarsacademy.in/state-board): state syllabus support.
+- [Class 10 tuition](https://vikarsacademy.in/class-10-online-tuition)
+- [Class 9 tuition](https://vikarsacademy.in/class-9-online-tuition)
+- [Class 6 to 8 tuition](https://vikarsacademy.in/class-6-8-online-tuition)
+- [Class 11 and 12 tuition](https://vikarsacademy.in/class-11-12-online-tuition)
+- [Online Maths tuition](https://vikarsacademy.in/online-maths-tuition)
+- [One-to-one tuition](https://vikarsacademy.in/one-to-one-online-tuition)
+- [Tuition fees guide](https://vikarsacademy.in/online-tuition-fees)
+- [CBSE two board exams 2027](https://vikarsacademy.in/guides/cbse-class-10-two-board-exams-2027)
 
 ## Booking
 - [Book a free demo class](https://vikarsacademy.in/#demo): two-step form (class and board, then parent's name, WhatsApp number and preferred time). Exposed to agents as WebMCP tool `book_free_demo`.

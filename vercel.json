@@ -10,7 +10,9 @@
     { "source": "/ib", "destination": "/ib.html" },
     { "source": "/state-board", "destination": "/state-board.html" },
     { "source": "/privacy", "destination": "/privacy.html" },
-    { "source": "/terms", "destination": "/terms.html" }
+    { "source": "/terms", "destination": "/terms.html" },
+    { "source": "/class-10-online-tuition", "destination": "/class-10-online-tuition.html" },
+    { "source": "/guides/cbse-class-10-two-board-exams-2027", "destination": "/guides/cbse-class-10-two-board-exams-2027.html" }
   ],
   "redirects": [
     { "source": "/cbse.html", "destination": "/cbse", "permanent": true },
@@ -19,6 +21,8 @@
     { "source": "/state-board.html", "destination": "/state-board", "permanent": true },
     { "source": "/privacy.html", "destination": "/privacy", "permanent": true },
     { "source": "/terms.html", "destination": "/terms", "permanent": true },
+    { "source": "/class-10-online-tuition.html", "destination": "/class-10-online-tuition", "permanent": true },
+    { "source": "/guides/cbse-class-10-two-board-exams-2027.html", "destination": "/guides/cbse-class-10-two-board-exams-2027", "permanent": true },
     { "source": "/contact", "destination": "/#demo", "permanent": false }
   ]
 }

@@ -814,6 +814,7 @@ footer .fgrid{grid-template-columns:1.6fr 1fr 1fr 1.3fr;gap:28px;align-items:sta
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CPHMYY9GYY"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-CPHMYY9GYY');</script>
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WVLS9KQ4');</script>
+<script defer src="/analytics.js"></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "EducationalOrganization", "@id": "https://vikarsacademy.in/#org", "name": "Vikar's Academy", "alternateName": "Vikars Academy", "url": "https://vikarsacademy.in/", "logo": "https://vikarsacademy.in/images/logo-icon.webp", "description": "Live online tuition for Class 6–12 students in India, for CBSE, ICSE/ISC, IB and State Board, in 1:1 or small groups of up to 3.", "areaServed": {"@type": "Country", "name": "India"}, "telephone": "+91-9141120380", "email": "vikarsacademy@gmail.com", "founder": {"@id": "https://vikarsacademy.in/#founder"}, "contactPoint": {"@type": "ContactPoint", "telephone": "+91-9141120380", "email": "vikarsacademy@gmail.com", "contactType": "admissions", "availableLanguage": ["English", "Hindi", "Tamil"]}, "sameAs": ["https://www.instagram.com/vikarsacademy/", "https://www.facebook.com/profile.php?id=61576582391137", "https://www.linkedin.com/company/vikar-s-academy/", "https://www.youtube.com/@vikarsacademy"]}, {"@type": "Person", "@id": "https://vikarsacademy.in/#founder", "name": "Karthika", "jobTitle": "Educator and Founder", "worksFor": {"@id": "https://vikarsacademy.in/#org"}, "image": "https://vikarsacademy.in/images/karthika-founder-hd.webp"}, {"@type": "Service", "name": "Online tuition for Class 6–12", "serviceType": "Online academic tuition", "provider": {"@id": "https://vikarsacademy.in/#org"}, "areaServed": {"@type": "Country", "name": "India"}, "audience": {"@type": "EducationalAudience", "educationalRole": "student"}, "offers": {"@type": "Offer", "name": "Free demo class", "price": "0", "priceCurrency": "INR", "url": "https://vikarsacademy.in/#demo"}, "potentialAction": {"@type": "ReserveAction", "name": "Book a free demo class", "target": {"@type": "EntryPoint", "urlTemplate": "https://vikarsacademy.in/#demo", "actionPlatform": ["https://schema.org/DesktopWebPlatform", "https://schema.org/MobileWebPlatform"]}}}]}</script>
 </head>
 <body>
@@ -1132,13 +1133,15 @@ document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(
  const step=n=>{f.classList.toggle('s2',n===2);$('dstep2').classList.toggle('show',n===2);$('dsb1').classList.toggle('on',n===1);$('dsb2').classList.toggle('on',n===2);if(n===2){$('dsum').textContent=`${val('class')} · ${val('board')} · Change`;}};
  const check1=()=>{const a=err('eclass',!val('class')),b=err('eboard',!val('board'));return !(a||b)};
  const check2=()=>{const a=err('ename',!$('dname').value.trim()),b=err('ephone',digits().length!==10);return !(a||b)};
- $('dnext').addEventListener('click',()=>{if(check1()){step(2);$('dname').focus({preventScroll:true});}});
+ $('dnext').addEventListener('click',()=>{if(check1()){step(2);document.dispatchEvent(new Event('demo:details'));$('dname').focus({preventScroll:true});}});
  $('dback').addEventListener('click',()=>step(1));
  f.addEventListener('change',e=>{if(e.target.name==='class')err('eclass',0);if(e.target.name==='board')err('eboard',0);if(e.target.name==='worry')build()});
  $('dname').addEventListener('input',()=>err('ename',0));$('dphone').addEventListener('input',()=>err('ephone',0));
  const build=()=>{const w=[...f.querySelectorAll('input[name="worry"]:checked')].map(x=>x.value);
   const msg=`Hi Vikar's Academy, I'd like to book a free demo class.\nParent: ${$('dname').value.trim()}\nWhatsApp: +91 ${digits()}\n${val('class')} · ${val('board')}\nFormat: ${val('format')}\nBest time: ${val('slot')}`+(w.length?`\nHelp with: ${w.join(', ')}`:'')+($('dupd').checked?'\nOK to send study tips':'')+`\nSource: ${$('dsrc').value}`;
-  $('walink').href='https://wa.me/919141120380?text='+encodeURIComponent(msg);return msg};
+  return msg};
+ // The link's own address stays free of the parent's name and number, because Google Analytics records the addresses of tapped links.
+ $('walink').addEventListener('click',e=>{e.preventDefault();const u='https://wa.me/919141120380?text='+encodeURIComponent(build()),w=window.open(u,'_blank');if(w)w.opener=null;else location.href=u});
  f.addEventListener('submit',e=>{
   e.preventDefault();
   const ok1=check1(),ok2=check2();
@@ -1146,7 +1149,7 @@ document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(
   const bot=f.elements.hp_url.value||Date.now()-t0<2500&&!e.agentInvoked;
   if(!(ok1&&ok2)){const m='Please fix: '+[...f.querySelectorAll('.derr:not([hidden])')].map(x=>x.textContent).join(' ');$('dlive').textContent=m;if(e.agentInvoked&&e.respondWith)e.respondWith(Promise.resolve(m));return}
   build();
-  if(!bot){const LU='https://script.google.com/macros/s/AKfycbwlofgIn9sfxk7kKe4-ine9lMd9bHTLN0c_4w5_VwVbHz-7pTKLWcHS3-c6bF0BXMklUw/exec',lb=new URLSearchParams({parent_name:$('dname').value.trim(),whatsapp:'+91 '+digits(),class:val('class'),board:val('board'),format:val('format'),slot:val('slot'),updates:$('dupd').checked?'yes':'no',source:$('dsrc').value,page:location.pathname,website:f.elements.hp_url.value});fetch(LU,{method:'POST',mode:'no-cors',credentials:'omit',keepalive:true,body:lb}).catch(()=>{try{navigator.sendBeacon(LU,lb)}catch(_){}})}
+  if(!bot){document.dispatchEvent(new Event('demo:booked'));const LU='https://script.google.com/macros/s/AKfycbwlofgIn9sfxk7kKe4-ine9lMd9bHTLN0c_4w5_VwVbHz-7pTKLWcHS3-c6bF0BXMklUw/exec',lb=new URLSearchParams({parent_name:$('dname').value.trim(),whatsapp:'+91 '+digits(),class:val('class'),board:val('board'),format:val('format'),slot:val('slot'),updates:$('dupd').checked?'yes':'no',source:$('dsrc').value,page:location.pathname,website:f.elements.hp_url.value});fetch(LU,{method:'POST',mode:'no-cors',credentials:'omit',keepalive:true,body:lb}).catch(()=>{try{navigator.sendBeacon(LU,lb)}catch(_){}})}
   $('dokname').textContent=$('dname').value.trim().split(' ')[0];
   f.classList.add('done');$('dok').hidden=false;$('dok').focus({preventScroll:true});
   const m=`Demo request ready for ${val('class')} ${val('board')}. Parent must tap "Send on WhatsApp" to confirm.`;

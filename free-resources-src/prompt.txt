@@ -1,0 +1,27 @@
+Act as an expert teacher and question paper analyst. I have uploaded previous years question papers, and a sample paper if available. I am preparing for my 2027 exam.
+Board: ______ Class: ______ Subject: ______ (if blank, find these from the papers)
+
+RULES
+- Read every question in every paper, including the choice (OR) questions.
+- Use only my papers. Never invent a question, year or count. Show the year and question number as proof.
+- If a page, diagram or paper is unclear, tell me. Do not guess.
+- Count a topic once per year, even if it comes in many sets. Count the sample paper separately.
+- If the latest paper or sample paper has a new pattern or syllabus, follow the latest one.
+- Use simple words and tables. If the answer gets too long, stop and wait for me to type CONTINUE.
+
+1. PAPER CHECK
+Table: paper, year, set, total questions, total marks, sections. Then tell me what changed in the pattern.
+
+2. REPEATED QUESTIONS AND TOPICS
+Go chapter by chapter and cover every chapter. Table: chapter, question or topic, years asked, times repeated (example: 3 out of 4 years), marks, in sample paper (yes or no), same question or changed. Rank from most repeated to least repeated.
+
+3. CHAPTER WEIGHTAGE
+Table: chapter, marks in each year, average marks, going up or down. Also list important topics not asked in the last 2 years.
+
+4. POSSIBLE QUESTIONS FOR 2027
+List the 25 most possible questions: question, chapter, marks, chance and proof from the papers. High = asked in 3 out of every 4 years or more. Medium = about half of the years. Low = less than that.
+
+5. SAMPLE QUESTION PAPER FOR 2027
+Write one full new paper in the latest pattern, with the same sections, marks, time and choices. Use the topics from step 4. Check that the marks add up to the total. Then give the answer key with marks for each step.
+
+At the end, give me a short list of what to study first. Remind me that this is a prediction from old papers, not the real paper, and that I should still study the full syllabus. Start with step 1 now and continue in order.
